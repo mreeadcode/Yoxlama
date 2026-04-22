@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Join Fairy Academy ✦ Become a Fairy</title>
+  <meta name="description" content="Fairy Academy qeydiyyat səhifəsi — öz sehrli akkauntunu yarat və bacılar ailəsinə qoşul." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Pacifico&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Quicksand:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Sol üst geri linki -->
+  <a href="index.html" class="back-home">← Back to Home</a>
+
+  <main class="auth-page">
+
+    <!-- ========== SOL PANEL — Dekorativ Illustrasiya ========== -->
+    <aside class="auth-visual" aria-hidden="true">
+      <!-- Üzən ulduzlar -->
+      <div class="auth-stars">
+        <span>✦</span>
+        <span>★</span>
+        <span>✧</span>
+        <span>♥</span>
+        <span>✦</span>
+        <span>★</span>
+        <span>✧</span>
+        <span>♥</span>
+      </div>
+
+      <div class="auth-visual-content">
+        <span class="auth-badge">✦ FAIRY ACADEMY ✦</span>
+        <h1>Welcome,<br />Future Fairy!</h1>
+
+        <!-- Dekorativ sehrli kristal -->
+        <div class="crystal" role="presentation"></div>
+
+        <p>
+          Your magical journey starts here ✨<br />
+          Akkauntunu yarat, sehrli elementini seç və bacılar ailəmizə qoşul.
+        </p>
+      </div>
+    </aside>
+
+    <!-- ========== SAĞ PANEL — Qeydiyyat Formu ========== -->
+    <section class="auth-form-panel">
+      <div class="auth-form-wrapper">
+        <h2>Create Your Account</h2>
+        <p class="subtitle">Sehrli macərana indicə başla ✨</p>
+
+        <!-- Forma — method="post" / action göstərilib, amma backend yoxdur -->
+        <form action="#" method="post" novalidate>
+
+          <!-- Ad + Soyad yanaşı -->
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First Name<span class="required">*</span></label>
+              <input
+                type="text"
+                id="firstName"
+                name="firstName"
+                placeholder="Aurelia"
+                required
+                autocomplete="given-name"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="lastName">Last Name<span class="required">*</span></label>
+              <input
+                type="text"
+                id="lastName"
+                name="lastName"
+                placeholder="Sparkle"
+                required
+                autocomplete="family-name"
+              />
+            </div>
+          </div>
+
+          <!-- Email -->
+          <div class="form-group">
+            <label for="email">Magic Email<span class="required">*</span></label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="your.magical@email.com"
+              required
+              autocomplete="email"
+            />
+          </div>
+
+          <!-- Username -->
+          <div class="form-group">
+            <label for="username">Fairy Username<span class="required">*</span></label>
+            <input
+              type="text"
+              id="username"
+              name="username"
+              placeholder="@sparklyfairy"
+              required
+              autocomplete="username"
+              minlength="3"
+            />
+          </div>
+
+          <!-- Parol + Təkrarla yanaşı -->
+          <div class="form-row">
+            <div class="form-group">
+              <label for="password">Secret Spell<span class="required">*</span></label>
+              <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="••••••••"
+                required
+                autocomplete="new-password"
+                minlength="6"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="confirmPassword">Repeat Spell<span class="required">*</span></label>
+              <input
+                type="password"
+                id="confirmPassword"
+                name="confirmPassword"
+                placeholder="••••••••"
+                required
+                autocomplete="new-password"
+                minlength="6"
+              />
+            </div>
+          </div>
+
+          <!-- Sevimli Element -->
+          <div class="form-group">
+            <label for="element">Your Magic Element<span class="required">*</span></label>
+            <select id="element" name="element" required>
+              <option value="" disabled selected>Choose your element ✨</option>
+              <option value="fire">✦ Fire — Alov və cəsarət</option>
+              <option value="water">✧ Water — Sakitlik və dərinlik</option>
+              <option value="nature">❋ Nature — Yaşıllıq və həyat</option>
+              <option value="light">★ Light — İşıq və ümid</option>
+              <option value="music">♪ Music — Melodiya və ritm</option>
+              <option value="tech">⚡ Technology — Gələcəyin sehri</option>
+            </select>
+          </div>
+
+          <!-- Checkbox -->
+          <label class="form-check">
+            <input type="checkbox" name="agree" required />
+            <span>
+              I agree to the <a href="#">magical rules</a> and promise to use my powers
+              only for good ✨
+            </span>
+          </label>
+
+          <!-- Submit -->
+          <button type="submit" class="btn-submit">
+            Create My Magic Account ✨
+          </button>
+
+          <!-- Divider və keçid linki -->
+          <div class="form-divider">or</div>
+
+          <p class="auth-switch">
+            Already a fairy?
+            <a href="login.html">Log in here</a>
+          </p>
+
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>

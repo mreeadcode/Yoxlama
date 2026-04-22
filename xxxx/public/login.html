@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Log In ✦ Fairy Academy</title>
+  <meta name="description" content="Fairy Academy giriş səhifəsi — öz sehrli akkauntuna daxil ol." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Pacifico&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Quicksand:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <a href="index.html" class="back-home">← Back to Home</a>
+
+  <main class="auth-page">
+
+    <!-- ========== SOL PANEL ========== -->
+    <aside class="auth-visual" aria-hidden="true">
+      <div class="auth-stars">
+        <span>✦</span>
+        <span>★</span>
+        <span>✧</span>
+        <span>♥</span>
+        <span>✦</span>
+        <span>★</span>
+        <span>✧</span>
+        <span>♥</span>
+      </div>
+
+      <div class="auth-visual-content">
+        <span class="auth-badge">✦ WELCOME BACK ✦</span>
+        <h1>Hello again,<br />Magical One!</h1>
+
+        <div class="crystal" role="presentation"></div>
+
+        <p>
+          Akademiyan səni gözləyir ✨<br />
+          Sehrini davam etdir, yeni macəralara hazır ol.
+        </p>
+      </div>
+    </aside>
+
+    <!-- ========== SAĞ PANEL ========== -->
+    <section class="auth-form-panel">
+      <div class="auth-form-wrapper">
+        <h2>Welcome Back ✨</h2>
+        <p class="subtitle">Öz sehrli akkauntuna daxil ol.</p>
+
+        <form action="#" method="post" novalidate>
+
+          <div class="form-group">
+            <label for="email">Email or Username<span class="required">*</span></label>
+            <input
+              type="text"
+              id="email"
+              name="email"
+              placeholder="your.magical@email.com"
+              required
+              autocomplete="username"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="password">Secret Spell<span class="required">*</span></label>
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="••••••••"
+              required
+              autocomplete="current-password"
+            />
+          </div>
+
+          <label class="form-check">
+            <input type="checkbox" name="remember" />
+            <span>Remember me ✨</span>
+          </label>
+
+          <button type="submit" class="btn-submit">
+            Enter the Academy ✨
+          </button>
+
+          <div class="form-divider">or</div>
+
+          <p class="auth-switch">
+            New to the Academy?
+            <a href="register.html">Create your account</a>
+          </p>
+
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>
